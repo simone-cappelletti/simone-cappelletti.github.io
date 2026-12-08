@@ -1,0 +1,35 @@
+/* Written by site/build.sh from the color sets of the app (ios/Unwind/Assets.xcassets): don't edit. */
+:root {
+  --canvas: #F6F3EE;
+  --surface: #FFFFFF;
+  --accent: #2F6F68;
+  --text-primary: #1C1F1E;
+  --text-secondary: #5E6662;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #141716;
+    --surface: #1E2221;
+    --accent: #7FC4B8;
+    --text-primary: #ECEFED;
+    --text-secondary: #A3ABA7;
+  }
+}
+@media (prefers-color-scheme: light) and (prefers-contrast: more) {
+  :root {
+    --canvas: #F6F3EE;
+    --surface: #FFFFFF;
+    --accent: #22514C;
+    --text-primary: #1C1F1E;
+    --text-secondary: #464B48;
+  }
+}
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --canvas: #141716;
+    --surface: #1E2221;
+    --accent: #93CDC3;
+    --text-primary: #ECEFED;
+    --text-secondary: #B2B9B5;
+  }
+}

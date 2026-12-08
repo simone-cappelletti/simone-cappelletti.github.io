@@ -1,0 +1,139 @@
+/* Unwind's site (D115). The colors are the app's: colors.css, which site/build.sh writes from the
+   asset catalog, sets the variables for light, dark and Increase Contrast. The titles and the name
+   in the logo are in Nunito Bold, the text in the system font, as in the app (D94). Sizes are in
+   rem, so the text follows the size chosen in the browser. */
+
+@font-face {
+  font-family: "Nunito";
+  src: url("fonts/Nunito-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  background-color: var(--canvas);
+  color: var(--text-primary);
+  font-family: -apple-system, system-ui, sans-serif;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  box-sizing: border-box;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2.5rem;
+}
+
+h1,
+h2,
+.logo {
+  font-family: "Nunito", -apple-system, system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 2.5rem 0 1rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+p,
+ul {
+  margin: 0 0 1rem;
+}
+
+ul {
+  padding-left: 1.5rem;
+}
+
+li + li {
+  margin-top: 0.25rem;
+}
+
+/* Links are in the accent and underlined: they don't stand out by color alone. */
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+a:focus-visible {
+  outline: 0.125rem solid var(--accent);
+  outline-offset: 0.125rem;
+  border-radius: 0.25rem;
+}
+
+/* The logo, as AppLogo draws it: the mark in the accent, then the name. The mark is the app's,
+   used as a mask over the accent, so it takes the colors of the theme. */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+.logo-mark {
+  display: inline-block;
+  height: 0.85em;
+  aspect-ratio: 708 / 164.5;
+  background-color: var(--accent);
+  -webkit-mask: url("mark.svg") center / contain no-repeat;
+  mask: url("mark.svg") center / contain no-repeat;
+}
+
+/* A group on a surface, like the app's cards. */
+.card {
+  background-color: var(--surface);
+  border-radius: 1.25rem;
+  padding: 1rem;
+  margin: 0 0 1.5rem;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card > :last-child {
+  margin-bottom: 0;
+}
+
+.lead {
+  font-size: 1.125rem;
+}
+
+footer {
+  margin-top: 2.5rem;
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}
+
+footer p {
+  margin-bottom: 0.5rem;
+}
+
+/* The entry page: the logo larger, and the pages in each language. */
+.home .logo {
+  font-size: 2rem;
+}
+
+.home .languages {
+  margin-top: 2.5rem;
+}
