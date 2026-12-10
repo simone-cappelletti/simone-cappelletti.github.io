@@ -1,10 +1,12 @@
-/* Written by site/build.sh from the color sets of the app (ios/Unwind/Assets.xcassets): don't edit. */
+/* Written by site/build.sh from the app's asset catalog (ios/Unwind/Assets.xcassets):
+   the color sets and the proportions of the mark. Don't edit. */
 :root {
   --canvas: #F6F3EE;
   --surface: #FFFFFF;
   --accent: #2F6F68;
   --text-primary: #1C1F1E;
   --text-secondary: #5E6662;
+  --mark-aspect-ratio: 708 / 164.5;
 }
 @media (prefers-color-scheme: dark) {
   :root {

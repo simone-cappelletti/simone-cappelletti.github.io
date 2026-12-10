@@ -1,7 +1,7 @@
-/* Unwind's site (D115). The colors are the app's: colors.css, which site/build.sh writes from the
-   asset catalog, sets the variables for light, dark and Increase Contrast. The titles and the name
-   in the logo are in Nunito Bold, the text in the system font, as in the app (D94). Sizes are in
-   rem, so the text follows the size chosen in the browser. */
+/* Unwind's site (D115). The colors are the app's: app.css, which site/build.sh writes from the
+   asset catalog, sets the variables for light, dark and Increase Contrast, and the proportions of
+   the mark. The titles and the name in the logo are in Nunito Bold, the text in the system font,
+   as in the app (D94). Sizes are in rem, so the text follows the size chosen in the browser. */
 
 @font-face {
   font-family: "Nunito";
@@ -72,7 +72,8 @@ a:focus-visible {
 }
 
 /* The logo, as AppLogo draws it: the mark in the accent, then the name. The mark is the app's,
-   used as a mask over the accent, so it takes the colors of the theme. */
+   used as a mask over the accent, so it takes the colors of the theme, and its proportions come
+   from its viewBox, in app.css. */
 .site-header {
   display: flex;
   flex-wrap: wrap;
@@ -93,7 +94,7 @@ a:focus-visible {
 .logo-mark {
   display: inline-block;
   height: 0.85em;
-  aspect-ratio: 708 / 164.5;
+  aspect-ratio: var(--mark-aspect-ratio);
   background-color: var(--accent);
   -webkit-mask: url("mark.svg") center / contain no-repeat;
   mask: url("mark.svg") center / contain no-repeat;
